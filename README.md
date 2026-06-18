@@ -120,7 +120,7 @@ OR
 dependencies:
   library_flutter_media_scroller:
     git:
-      url: https://github.com/AkshaySarkale/library_flutter_media_scroller.git
+      url: https://github.com/Excelsior-Technologies-Community/library_flutter_media_scroller.git
 ```
 
 Or run:
