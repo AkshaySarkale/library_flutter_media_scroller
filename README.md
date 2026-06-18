@@ -293,7 +293,7 @@ onMenuToggle: (isOpen) {}
 ## Demo Vedio
 Expandable Floating Action Menu
 
-<img src="assets/demo1.gif.gif" height="300">
+<img src="assets/demo1.gif" height="300">
 
 <img src="assets/demo2.gif" height="300">
 
